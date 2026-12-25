@@ -1,0 +1,38 @@
+[
+ {
+  "question": "Which candidates have culinary management experience and what do they cook?",
+  "sources": [
+   "61322296",
+   "35157762",
+   "25924968"
+  ],
+  "answer": "[CV 61322296] contains evidence of culinary management experience, having worked as an Executive Chef in a restaurant setting. The candidate managed food production for high-volume restaurants, luxury hotels, and large-event catering for up to 500 people, coordinating the activities of 10+ kitchen employees. However, the specific cuisines cooked are not mentioned in this CV.\n\n[CV 35157762] also contains evidence of culinary management experience, specifically as a Sous Chef, Pastry Chef, Line Cook, and Prep Cook. The candidate has worked in various roles including Grill Cook, Deep Fryer, Beverage Designer, and Prep Cook and Serving. The specific cuisines cooked are not mentioned in this CV."
+ },
+ {
+  "question": "Which candidates have general ledger and reconciliation experience?",
+  "sources": [
+   "30361788",
+   "25127518",
+   "23387174"
+  ],
+  "answer": "[CV 30361788] contains evidence of general ledger and reconciliation experience, as evidenced by performing all general ledger duties for the district, reconciling multiple bank accounts monthly, and creating periodic reports comparing budgeted costs to actual costs.\n\n[CV 23387174] also contains evidence of general ledger and reconciliation experience, as evidenced by highlights such as Monthly Bank Reconciliations, Month end closing process, and General Ledger Reconciliations (Debtors / Creditors / Income & Expenditure)."
+ },
+ {
+  "question": "Which candidates have Active Directory and server administration experience?",
+  "sources": [
+   "13836471",
+   "27902692",
+   "39413067"
+  ],
+  "answer": "[CV 13836471] contains evidence of Active Directory and server administration experience, having worked with Microsoft Active Directory administration with 100 PCs on Windows 7 and Windows XP, as well as Windows Server 2008 R2 administration.\n\n[CV 27902692] does not contain evidence of Active Directory or server administration experience."
+ },
+ {
+  "question": "Which candidates have recruitment and benefits administration experience?",
+  "sources": [
+   "13520837",
+   "19179079",
+   "11378657"
+  ],
+  "answer": "[CV 19179079] contains evidence of recruitment and benefits administration experience, having worked as a Recruiting and HR Manager and having experience with HR management and ADP Workforce Now Benefits Administration.\n\n[CV 11378657] does not contain evidence of recruitment and benefits administration experience."
+ }
+]

@@ -1,0 +1,7 @@
+representation,model,dim,accuracy,precision,recall,f1_macro
+BoW,NaiveBayes,6759,0.801,0.8088,0.8016,0.8007
+BoW,KNN,6759,0.7573,0.7563,0.76,0.7561
+TF-IDF,NaiveBayes,6759,0.7913,0.8069,0.7928,0.7899
+TF-IDF,KNN,6759,0.767,0.7737,0.769,0.7682
+Word2Vec,NaiveBayes,100,0.7427,0.7732,0.7448,0.7506
+Word2Vec,KNN,100,0.7524,0.7546,0.7547,0.7531

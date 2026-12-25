@@ -1,0 +1,5 @@
+,P@10 (reported sets),P@10 (100 draws),std over draws
+similarity,0.83,0.837,0.026
+similarity+skills,0.85,0.832,0.025
+similarity+domain,0.87,0.889,0.023
+full score,0.89,0.883,0.023

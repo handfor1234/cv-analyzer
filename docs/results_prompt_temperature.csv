@@ -1,0 +1,7 @@
+prompt,temperature,skill_recall,valid_json,n_skills,run_to_run_jaccard,sec_per_call
+basic,0.0,0.733,1.0,6.333,,5.001
+basic,0.7,0.75,1.0,6.333,0.542,3.889
+basic,1.2,0.717,1.0,6.25,0.425,4.746
+structured,0.0,0.833,1.0,7.167,,6.176
+structured,0.7,0.783,1.0,7.333,0.651,5.019
+structured,1.2,0.717,1.0,7.333,0.301,5.556

@@ -1,0 +1,10 @@
+cluster,size,main domain,purity,top skills
+0,38,TEACHER,1.0,"teacher, lesson, classroom, parents, lesson plans, students, teachers, teaching, learning, curriculum"
+1,62,INFORMATION-TECHNOLOGY,1.0,"information technology, servers, active directory, hardware, server, network, directory, hardware software, infrastructure, cisco"
+2,12,HEALTHCARE,1.0,"patient, patients, healthcare, clinical, care, medical, patient care, physicians, hospital, physician"
+3,29,CONSTRUCTION,1.0,"construction, construction manager, construction projects, subcontractors, subcontractor, construction management, contractors, construction project, contractor, residential"
+4,14,AVIATION,0.86,"aviation, aircraft, flight, navy, repair, military, naval, air, inspection, secret"
+5,92,ACCOUNTANT,1.0,"accountant, general ledger, ledger, entries, financial statements, reconciliations, journal, journal entries, statements, fixed assets"
+6,84,CHEF,1.0,"culinary, sous, chef, menu, kitchen, menus, executive chef, sous chef, culinary arts, restaurant"
+7,16,FITNESS,1.0,"fitness, exercise, personal trainer, group fitness, fitness classes, weight, health fitness, fitness goals, trainer, fitness instructor"
+8,53,HR,1.0,"human resources, compensation, hris, human, recruitment, generalist, orientation, benefits, human resource, employment"

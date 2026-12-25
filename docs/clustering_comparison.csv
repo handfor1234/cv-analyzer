@@ -1,0 +1,3 @@
+method,silhouette,ARI vs domain
+K-means,0.256,0.996
+HAC (Ward),0.249,0.973

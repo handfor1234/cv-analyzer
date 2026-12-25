@@ -1,0 +1,4 @@
+,precision@10,std,seconds/query
+Classic (TF-IDF),0.83,0.067,0.004
+LLM only,0.3,0.133,88.253
+Hybrid agent,0.89,0.057,37.838
